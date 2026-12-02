@@ -10,8 +10,8 @@ Build-Depends: libtirpc-dev, debhelper (>= 12), dh-python, dh-make, python3-setu
 Package-List:
  zthin deb libs optional arch=s390x
 Checksums-Sha1:
- 6f491568d5192758b456d4f27ac558ce41a5bc9e 306822 zthin_3.2.0~pre.tar.gz
+ 5c190e6e5144bec7cb42ba583bf86526877e25b0 311168 zthin_3.2.0~pre.tar.gz
 Checksums-Sha256:
- 10ce9634d1700d564c726e2c50dbdea56f0b19cc81337889e27910c4264bf4f5 306822 zthin_3.2.0~pre.tar.gz
+ 3b1e6390921e1fe3f257ee2047c5547456936e8de27df91fe52a34859a6b6485 311168 zthin_3.2.0~pre.tar.gz
 Files:
- 518b415ce8ab674b8825a9666e5a3a37 306822 zthin_3.2.0~pre.tar.gz
+ b7f3aad09aa37c372bb1f05248f9422f 311168 zthin_3.2.0~pre.tar.gz
