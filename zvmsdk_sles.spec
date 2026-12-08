@@ -31,7 +31,7 @@ python3 setup.py build
 %install
 python3 setup.py install --single-version-externally-managed -O1 --root=%{buildroot} --record=INSTALLED_FILES
 find %{buildroot} -name __pycache__ | sed 's!^%{buildroot}!%dir !' >> INSTALLED_FILES
-find %{buildroot}/usr/lib/python3.6/site-packages -type d -not -path '*/__pycache__*' | sed 's!^%{buildroot}!%dir !' | sort --unique >> INSTALLED_FILES
+find %{buildroot}/usr/lib/python3*/site-packages -type d -not -path '*/__pycache__*' | sed 's!^%{buildroot}!%dir !' | sort --unique >> INSTALLED_FILES
 
 mkdir -p %{buildroot}/var/lib/zvmsdk
 mkdir -p %{buildroot}/etc/zvmsdk
