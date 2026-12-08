@@ -23,8 +23,8 @@ The System z/VM cloud connector is a set of APIs to be used
 by external API consumer.
 
 %prep
-tar -zxvf ../SOURCES/zvmsdk.tar.gz -C ../BUILD/ --strip 1
-cp ../SOURCES/vhost.config ../BUILD/zvmsdk.conf
+tar -zxvf %{SOURCE0} --strip 1
+cp %{SOURCE1} zvmsdk.conf
 
 %build
 python3 setup.py build
@@ -39,7 +39,7 @@ mkdir -p %{buildroot}/var/opt/zvmsdk
 mkdir -p %{buildroot}/etc/httpd/conf.d
 
 cp zvmsdklogs %{buildroot}/var/opt/zvmsdk
-cp ../BUILD/zvmsdk.conf %{buildroot}/etc/httpd/conf.d/
+cp zvmsdk.conf %{buildroot}/etc/httpd/conf.d/
 
 %clean
 rm -rf %{buildroot}

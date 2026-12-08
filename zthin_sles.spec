@@ -23,7 +23,7 @@ BuildRequires: libtirpc-devel
 %define builddate %(date)
 
 %prep
-tar -zxvf ../SOURCES/zthin-build.tar.gz -C ../BUILD/ --strip 1
+tar -zxvf %{SOURCE0} --strip 1
 
 %build
 make
