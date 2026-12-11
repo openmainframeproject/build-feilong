@@ -14,6 +14,7 @@ BuildArch: noarch
 Group: System/tools
 Autoreq: no
 Requires: python3 >= 2.7, python3-netaddr >= 0.7.5, python3-WebOb >= 1.7.4, python3-PyJWT >= 2.4.0, python3-requests >= 2.6.0, python3-jsonschema >= 2.3.0, python3-six >= 1.9.0, zthin >= 3.1.0, apache2 >= 2.4.0, apache2-mod_wsgi-python3 >= 4.5, python3-Jinja2, python3-Routes, python3-PyYAML
+Requires(post): shadow
 BuildRoot: %{_tmppath}/zvmsdk
 Prefix: /opt/zvmsdk
 BuildRequires: python3-setuptools
