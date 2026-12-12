@@ -55,7 +55,7 @@ make clean
 
 %post
 
-ln -sfd %{prefix}/bin/smcli $RPM_BUILD_ROOT/usr/bin
+ln -sf %{prefix}/bin/smcli $RPM_BUILD_ROOT/usr/bin
 chmod 755 $RPM_BUILD_ROOT/usr/bin/smcli
 
 # Create log file for zThin
