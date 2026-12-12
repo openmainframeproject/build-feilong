@@ -14,6 +14,7 @@ BuildArch: noarch
 Group: System/tools
 Autoreq: no
 Requires: python3 >= 2.7, python3-netaddr >= 0.7.5, python3-jwt >= 1.0.1, python3-requests >= 2.6.0, python3-routes >= 2.2, python3-webob >= 1.2.3, python3-jsonschema >= 2.3.0, python3-six >= 1.9.0, zthin >= 3.1.0, httpd >= 2.4.0, python3-mod_wsgi, python3-jinja2, s390utils
+Requires(pre): shadow-utils
 BuildRoot: %{_tmppath}/zvmsdk
 Prefix: /opt/zvmsdk
 BuildRequires: python3-setuptools
