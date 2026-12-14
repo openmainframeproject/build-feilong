@@ -8,7 +8,7 @@ Homepage: http://feilong.readthedocs.io
 
 Package: zthin
 Architecture: s390x
-Depends: python3-webob, python3-mock, python3-netaddr, python3-routes, python3-testtools
+Depends: ${shlibs:Depends}, ${misc:Depends}
 Description: zthin package
  The System z hardware control point (zThin) is a set of APIs to interface with
  z/VM SMAPI. It is used to manage virtual machines running Linux on
