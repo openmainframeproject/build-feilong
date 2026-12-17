@@ -6,6 +6,7 @@ Build-Depends: debhelper (>=12), dh-python, python3-all,  python3-setuptools
 Standards-Version: 3.12.3
 Homepage: http://feilong.readthedocs.io
 X-Python-Version: >= 3.12.3
+XS-Debtransform-Release: 1
 
 Package: zvmsdk
 Architecture: all
