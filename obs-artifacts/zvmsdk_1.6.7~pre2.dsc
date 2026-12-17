@@ -10,8 +10,8 @@ Build-Depends: debhelper (>= 12), dh-python, python3-all, python3-setuptools
 Package-List:
  zvmsdk deb libs optional arch=all
 Checksums-Sha1:
- 3fa758c3af68a4a87b058b7a418ced5cf4cb42e6 11716064 zvmsdk_1.6.7~pre2.tar.gz
+ 151016d22c0e97183df78e348c4fab354287929e 11782982 zvmsdk_1.6.7~pre2.tar.gz
 Checksums-Sha256:
- 1d127f82107f375cc9f0e156d6e282711ffddd2ec373cd1732b91d1febd769ad 11716064 zvmsdk_1.6.7~pre2.tar.gz
+ 017bb118b724ad74bfdd8c9931b4b73fe754d4b7c31b7933f29361cb4aa32524 11782982 zvmsdk_1.6.7~pre2.tar.gz
 Files:
- f5936965152850d7b865bad5fe279528 11716064 zvmsdk_1.6.7~pre2.tar.gz
+ e3411d4bc28fb379538b3e44698f3b85 11782982 zvmsdk_1.6.7~pre2.tar.gz
