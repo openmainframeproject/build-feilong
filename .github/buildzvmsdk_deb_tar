@@ -33,3 +33,12 @@ cp -r ../sdkdeb/* debian/ || { echo "Failed to copy files to debian directory"; 
 
 # Build the package
 dpkg-buildpackage -S -d
+
+# OBS appends its build counter to the version (for instance 3.2.0~pre+1.1)
+# only when the .dsc contains "OBS-DCH-RELEASE: 1", spelled in capitals.
+# dpkg-source would write a field from debian/control as "Obs-Dch-Release",
+# so add it to the .dsc here.
+for dsc in ../zvmsdk_*.dsc; do
+    test -f "$dsc" || { echo "No .dsc file found"; exit 1; }
+    echo "OBS-DCH-RELEASE: 1" >> "$dsc" || { echo "Failed to update $dsc"; exit 1; }
+done
