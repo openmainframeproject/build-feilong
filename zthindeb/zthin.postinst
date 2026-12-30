@@ -13,12 +13,16 @@ ln -sf /opt/zthin/bin/smcli /usr/bin/smcli
 mkdir -p /var/log/zthin
 touch /var/log/zthin/zthin.log
 
-# syslog located in different directories in Red Hat/SUSE
-ZTHIN_LOG_HEADER="# Logging for SDK zThin"
-ZTHIN_LOG="/var/log/zthin/zthin.log"
-echo "Configuring syslog"
+# On Ubuntu, rsyslog runs as user "syslog" and cannot write to files of root.
+# On Debian, it runs as root.
+if getent passwd syslog > /dev/null; then
+    chown syslog:adm /var/log/zthin/zthin.log
+    chmod 640 /var/log/zthin/zthin.log
+fi
 
-grep ${ZTHIN_LOG} /etc/rsyslog.conf > /dev/null || (echo -e "\n${ZTHIN_LOG_HEADER}\nlocal5.*        ${ZTHIN_LOG}" >> /etc/rsyslog.conf)
+echo "Configuring rsyslog"
+grep -q /var/log/zthin/zthin.log /etc/rsyslog.conf ||
+    echo -e "\n# Logging for SDK zThin\nlocal5.*        /var/log/zthin/zthin.log" >> /etc/rsyslog.conf
 
 cp /var/opt/zthin/zthinlogs /etc/logrotate.d
 systemctl restart rsyslog
