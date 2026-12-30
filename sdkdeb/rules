@@ -17,10 +17,10 @@ export RPM_BUILD_ROOT=$HOME
 override_dh_auto_build:
 	dh_auto_build
 
-override_dh_install:
-	# rm -rf $(CURDIR)/debian/tmp
+override_dh_auto_install:
 	python3 setup.py install -f --install-layout=deb --root=$(CURDIR)/debian/zvmsdk
-	PYTHONPATH=$(CURDIR)/debian/tmp/usr/lib/python3.12/dist-packages
+
+override_dh_install:
 	mkdir -p $(CURDIR)/debian/zvmsdk/var/opt/zvmsdk
 	cp zvmsdklogs $(CURDIR)/debian/zvmsdk/var/opt/zvmsdk/
 	cp data/sudoers-zvmsdk $(CURDIR)/debian/zvmsdk/var/opt/zvmsdk/
